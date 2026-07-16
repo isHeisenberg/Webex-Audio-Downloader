@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Webex Audio Downloader",
+  "version": "1.0.0",
+  "description": "Download the audio from the open Webex recording",
+  "permissions": ["activeTab", "alarms", "debugger", "downloads", "storage"],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Download Webex audio"
+  }
+}

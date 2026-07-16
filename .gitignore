@@ -1,0 +1,8 @@
+.venv/
+.webex_chrome_profile/
+.webex_profile/
+.webex_edge_profile/
+.webex_edge_dev_profile/
+.agents/
+__pycache__/
+*.pyc
